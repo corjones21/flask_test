@@ -1,0 +1,6 @@
+.env
+smtp.env
+smtp_test.py
+__pycache__/
+*.pyc
+.DS_Store
